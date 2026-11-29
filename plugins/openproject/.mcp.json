@@ -4,6 +4,11 @@
       "type": "stdio",
       "command": "bun",
       "args": ["scripts/server.ts"]
+    },
+    "openproject-assistente-patrizia": {
+      "type": "stdio",
+      "command": "bun",
+      "args": ["scripts/assistente-patrizia-server.ts"]
     }
   }
 }
