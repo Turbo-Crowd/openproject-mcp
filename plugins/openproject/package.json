@@ -25,6 +25,7 @@
   },
   "scripts": {
     "build": "bun build scripts/server.ts --target=node --outfile dist/openproject-mcp.js --banner '#!/usr/bin/env node'",
+    "build:assistente-patrizia": "bun build scripts/assistente-patrizia-server.ts --target=node --outfile dist/assistente-patrizia-mcp.js --banner '#!/usr/bin/env node'",
     "typecheck": "tsc --noEmit",
     "test": "bun test",
     "test:coverage": "bun test --coverage",
